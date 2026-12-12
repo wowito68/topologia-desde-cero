@@ -1,0 +1,9 @@
+# Sitio generado y cachés de Jekyll
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Carpetas de Bundler
+.bundle/
+vendor/
