@@ -72,7 +72,7 @@ $$
 b_k = \dim(\text{ciclos}_k) - \dim(\text{bordes}_k)
 $$
 
-Si escribimos ∂_k como una matriz, con una fila por símplice de dimensión k y una columna por cara de dimensión k − 1, los ciclos son el núcleo de ∂_k y los bordes son la imagen de ∂_{k+1}. Con el teorema del rango queda una fórmula que solo usa rangos:
+Si escribimos $$\partial_k$$ como una matriz, con una fila por símplice de dimensión k y una columna por cara de dimensión k − 1, los ciclos son el núcleo de $$\partial_k$$ y los bordes son la imagen de $$\partial_{k+1}$$. Con el teorema del rango queda una fórmula que solo usa rangos:
 
 $$
 b_k = (n_k - \operatorname{rango}\partial_k) - \operatorname{rango}\partial_{k+1}
