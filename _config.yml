@@ -1,0 +1,17 @@
+title: Topología Computacional desde Cero
+description: La forma de los datos, paso a paso, de los complejos simpliciales a la homología persistente y sus usos en neurociencia.
+theme: just-the-docs
+url: https://wowito68.github.io
+baseurl: /topologia-desde-cero
+lang: es
+search_enabled: true
+color_scheme: light
+aux_links:
+  Portafolio de Guillermo: https://wowito68.github.io/
+  Neurocomputación desde Cero: https://wowito68.github.io/neuro-desde-cero/
+  Visión desde Cero: https://wowito68.github.io/vision-desde-cero/
+  Repositorio: https://github.com/wowito68/topologia-desde-cero
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
