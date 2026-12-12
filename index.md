@@ -24,6 +24,6 @@ Un curso abierto de topología computacional con una meta concreta: medir la **f
 
 **Primera clase:** 01 Fundamentos → 01 Forma a partir de puntos.
 
-**Estado:** curso en construcción. Ya está disponible el módulo 01 completo (tres clases). Publicaremos cada unidad cuando sus explicaciones, ejercicios y código estén revisados.
+**Estado:** curso en construcción. Ya están disponibles los módulos 01 y 02 completos (seis clases). Publicaremos cada unidad cuando sus explicaciones, ejercicios y código estén revisados.
 
-[Comenzar por los fundamentos]({{ "/fundamentos/" | relative_url }})
+[Comenzar por los fundamentos]({{ "/fundamentos/" | relative_url }}) · [Ir a persistencia]({{ "/persistencia/" | relative_url }})
